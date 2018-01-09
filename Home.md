@@ -6,6 +6,7 @@ Welcome to the zunda-cafe wiki!
 
 ## 取り組みの記録
 * [[取り組みの記録_2017年まとめ]]
+* [取り組みの記録_20121223](https://github.com/zunda-cafe/zunda-devstudy/wiki/Zunda-cafe2018%E5%B9%B4%E6%96%B9%E9%87%9D)
 * [[取り組みの記録_20171126]]
 * [[取り組みの記録_20171028]]
 * [[取り組みの記録_20170924]]
